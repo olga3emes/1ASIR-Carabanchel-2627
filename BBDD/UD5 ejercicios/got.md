@@ -62,6 +62,7 @@ Una misma persona puede pertenecer a varias organizaciones a lo largo de su vida
 
 Del mismo modo, las organizaciones pueden participar en guerras, eventos históricos o alianzas políticas.
 
+
 # Ejércitos, guerras y batallas
 
 Uno de los objetivos principales del sistema consiste en documentar todos los conflictos armados ocurridos durante la historia conocida.
