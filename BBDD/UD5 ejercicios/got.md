@@ -73,7 +73,7 @@ Cada guerra puede estar formada por múltiples campañas militares y numerosas b
 
 En cada batalla participan ejércitos, comandantes, aliados y diferentes facciones. Los archiveros desean conservar información acerca de qué participantes intervinieron, en qué bando combatieron, qué resultado obtuvieron y qué consecuencias tuvo la batalla para ellos.
 
-Además, cada ejército puede estar asociado a una casa noble, un reino o una organización militar concreta.
+Además, cada ejército puede estar asociado a una casa noble, una organización militar concreta.
 
 # Dragones y criaturas legendarias
 
